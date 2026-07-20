@@ -1,0 +1,21 @@
+{
+  "name": "shesecure-backend-mock",
+  "version": "1.0.0",
+  "description": "Mock API, database verification, and performance load tests for SheSecure",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest tests/**/*.test.js --runInBand",
+    "load-test": "node load-tests/run-load-test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "autocannon": "^7.15.0"
+  }
+}
