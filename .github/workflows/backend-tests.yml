@@ -44,6 +44,11 @@ jobs:
       run: |
         python load-tests/run_load_test.py 5
 
+    - name: Publish Tabular Test Cases Report to Actions Summary
+      run: |
+        echo "## 📊 SheSecure Backend & Performance - 300 Test Cases Report Table" >> $GITHUB_STEP_SUMMARY
+        cat TEST_CASES.md >> $GITHUB_STEP_SUMMARY
+
     - name: Archive Backend Test Reports
       uses: actions/upload-artifact@v4
       with:
