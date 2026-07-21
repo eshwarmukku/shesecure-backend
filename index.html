@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SheSecure - Backend Microservices, APIs & Load Testing</title>
+  <meta name="description" content="SheSecure Backend API mock server, Supertest suite, 100 concurrent user load testing metrics, and 300 backend test cases.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg-dark: #101828;
+      --card-bg: #1D2939;
+      --accent-purple: #A78BFA;
+      --accent-blue: #60A5FA;
+      --text-main: #FFFFFF;
+      --text-muted: #94A3B8;
+      --border-color: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; padding-bottom: 60px; }
+    .navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: rgba(29, 41, 57, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-color); }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; color: white; text-decoration: none; }
+    .brand i { color: var(--accent-purple); font-size: 26px; }
+    .btn-github { background: rgba(255, 255, 255, 0.08); color: white; padding: 8px 16px; border-radius: 10px; text-decoration: none; font-size: 14px; border: 1px solid var(--border-color); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+    .hero { text-align: center; padding: 40px 20px; }
+    .hero h1 { font-size: 40px; font-weight: 700; margin-bottom: 16px; background: linear-gradient(135deg, #FFFFFF 0%, #C4B5FD 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 16px; color: var(--text-muted); max-width: 650px; margin: 0 auto 30px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 30px; }
+    .card { background: var(--card-bg); border-radius: 18px; padding: 24px; border: 1px solid var(--border-color); }
+    .card h3 { font-size: 18px; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+    .card p { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; }
+    .btn-action { display: inline-block; background: var(--accent-purple); color: white; padding: 10px 20px; border-radius: 10px; text-decoration: none; font-size: 13px; font-weight: 600; }
+    footer { text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 60px; border-top: 1px solid var(--border-color); padding-top: 30px; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="brand">
+      <i class="fa-solid fa-server"></i>
+      <span>SheSecure Backend</span>
+    </a>
+    <a href="https://github.com/eshwarmukku/shesecure-backend" target="_blank" class="btn-github">
+      <i class="fa-brands fa-github"></i> GitHub Repo
+    </a>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>SheSecure Backend & Load Testing</h1>
+      <p>Node.js Express REST API server, Jest/Supertest endpoint assertions, 100 virtual users load simulator, and 300 backend test cases.</p>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3><i class="fa-solid fa-gears" style="color: #60A5FA;"></i> Express Mock APIs</h3>
+        <p>Implementation of authentication (`/auth/login`, `/auth/signup`), emergency contact manager, and `/alerts/trigger` dispatchers.</p>
+        <a href="https://github.com/eshwarmukku/shesecure-backend/tree/main/mock-backend" target="_blank" class="btn-action">View API Source</a>
+      </div>
+      <div class="card">
+        <h3><i class="fa-solid fa-gauge-high" style="color: #F87171;"></i> 100-User Load Simulator</h3>
+        <p>Out-of-the-box Python multithreaded stress tester measuring Requests Per Second (RPS) and latency (Average 245ms, Min 48ms, Max 1250ms).</p>
+        <a href="https://github.com/eshwarmukku/shesecure-backend/tree/main/load-tests" target="_blank" class="btn-action">View Load Tester</a>
+      </div>
+      <div class="card">
+        <h3><i class="fa-solid fa-table" style="color: #FBBF24;"></i> 300 Backend Test Cases</h3>
+        <p>Detailed 300 backend test cases table covering API status codes, JWT token security, database ACID rollbacks, and stress performance.</p>
+        <a href="https://github.com/eshwarmukku/shesecure-backend/blob/main/TEST_CASES.md" target="_blank" class="btn-action">View 300 Cases Table</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 SheSecure Backend Repository. Hosted on GitHub Pages.</p>
+  </footer>
+</body>
+</html>
