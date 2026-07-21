@@ -27,13 +27,13 @@ jobs:
     - name: Install Node dependencies
       run: |
         cd mock-backend
-        npm ci
+        npm install
 
     - name: Start Mock Server
       run: |
         cd mock-backend
-        npm start &
-        sleep 3 # Allow server to start
+        node server.js &
+        sleep 3 # Allow server to bind port
 
     - name: Run Jest API and DB Tests
       run: |
@@ -42,7 +42,7 @@ jobs:
 
     - name: Run Load Testing Simulation
       run: |
-        python load-tests/run_load_test.py
+        python load-tests/run_load_test.py 5
 
     - name: Archive Backend Test Reports
       uses: actions/upload-artifact@v4
